@@ -1,0 +1,6 @@
+rfdetr
+ipykernel 
+wandb>=0.12.10
+torch
+rfdetr[train,loggers]
+ultralytics
